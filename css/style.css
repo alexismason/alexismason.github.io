@@ -838,4 +838,42 @@ footer::before {
 /* subtle profile pop */
 .header-profile.hero-item {
   animation-duration: 0.9s;
+
+}
+/* ✅ Leadership mobile fix: prevent logo overlapping text */
+@media (max-width: 780px) {
+  .leadership-top {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .leadership-logo {
+    position: static !important;   /* prevents overlap if anything set absolute */
+    width: 72px;                   /* bigger + consistent */
+    height: 72px;
+    margin: 0;                     /* no negative margin */
+    flex: 0 0 auto;
+  }
+
+  .leadership-headings {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .leadership-title,
+  .leadership-subtitle {
+    padding-left: 0 !important;    /* prevents “timeline indent” from pushing under logo */
+  }
+
+  /* If your leadership cards still have left padding from the old timeline layout */
+  .leadership-block {
+    padding-left: 1.25rem !important;
+  }
+
+  /* If you still have the old timeline vertical line on mobile, hide it */
+  .leadership-timeline::before {
+    display: none;
+  }
 }
