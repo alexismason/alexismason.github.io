@@ -1,4 +1,4 @@
-/* css/style.css (UPDATED: blue scheme like screenshot + keeps animations + mobile-friendly + footer visible) */
+/* css/style.css */
 
 /* =========================
    Global Variables & Resets
@@ -10,22 +10,15 @@
   --card-pad: 2rem;
   --card-radius: 16px;
   --shadow-soft: 0 8px 22px rgba(16, 24, 40, 0.12);
-
-  /* 🔵 blue nav like screenshot */
   --nav-bg: #2f4468;
-
-  /* 🩶 light page background */
   --page-bg: #eef2f6;
   --page-bg-2: #e6ebf2;
-
   /* accents */
   --accent: #2f5fd1;
   --accent-strong: #1f4fbf;
-
   /* cards */
   --card-bg: #ffffff;
   --card-border: #dfe6ef;
-
   /* text */
   --text: #0f172a;
   --muted: #5b667a;
@@ -51,7 +44,7 @@ body {
   margin: 0;
   padding: 0;
   background: transparent;
-  color: var(--text); /* ✅ fixed */
+  color: var(--text); 
 }
 
 /* =========================
@@ -227,8 +220,8 @@ main {
 /* the 3 lines */
 .nav-toggle span {
   display: block;
-  width: 24px;          /* slightly shorter = cleaner */
-  height: 3px;          /* 🔥 thicker so it looks like a burger */
+  width: 24px;          
+  height: 3px;         
   background: #ffffff;
   border-radius: 999px;
   transition: all 0.25s ease;
@@ -342,7 +335,7 @@ main {
 .about-text-col {
   flex: 1;
   min-width: 240px;
-  color: var(--text); /* ✅ */
+  color: var(--text); 
 }
 
 .about-text-col h2 {
@@ -359,14 +352,14 @@ main {
   margin: 0;
   font-size: 1.08rem;
   line-height: 1.7;
-  color: var(--muted); /* ✅ */
+  color: var(--muted); 
 }
 
 /* =========================
    Page Header (generic)
    ========================= */
 main > header h1 {
-  color: var(--text); /* ✅ was white */
+  color: var(--text); 
   text-align: center;
   margin-top: 0;
 }
@@ -379,7 +372,7 @@ footer {
   width: 100%;
   text-align: center;
 
-  color: var(--muted); /* ✅ */
+  color: var(--muted);
   padding: 2rem 1rem 1.5rem 1rem;
   margin-top: 2rem;
 
@@ -396,7 +389,7 @@ footer::before {
   width: min(92%, 900px);
   height: 1px;
   margin: 0 auto 1.25rem auto;
-  background: rgba(15, 23, 42, 0.10); /* ✅ */
+  background: rgba(15, 23, 42, 0.10); 
 }
 
 /* =========================
@@ -413,13 +406,13 @@ footer::before {
 }
 
 .projects-title {
-  color: var(--text); /* ✅ */
+  color: var(--text); 
   font-size: clamp(2rem, 4vw, 2.6rem);
   margin: 0 0 0.75rem 0;
 }
 
 .projects-desc {
-  color: var(--muted); /* ✅ */
+  color: var(--muted); 
   font-size: 1.1rem;
   margin: 0 auto 2rem auto;
   max-width: 820px;
@@ -438,7 +431,7 @@ footer::before {
   border-radius: var(--card-radius);
   box-shadow: var(--shadow-soft);
   padding: 1.6rem 1.35rem;
-  color: var(--text); /* ✅ */
+  color: var(--text); 
   text-align: left;
   border: 1px solid var(--card-border);
 }
@@ -447,7 +440,7 @@ footer::before {
   margin: 0 0 0.5rem 0;
   font-size: 1.25rem;
   line-height: 1.25;
-  color: var(--text); /* ✅ */
+  color: var(--text); 
 }
 
 .project-subtitle {
@@ -459,7 +452,7 @@ footer::before {
 
 .project-card p {
   margin: 0;
-  color: var(--muted); /* ✅ */
+  color: var(--muted); 
   font-size: 1.02rem;
   line-height: 1.65;
 }
@@ -877,3 +870,4 @@ footer::before {
     display: none;
   }
 }
+
